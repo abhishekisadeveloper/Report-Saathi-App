@@ -24,6 +24,43 @@
       { "id": "hinglish", "label": "Hinglish" }
     ]
   },
+    "analysisProgress": {
+      "title": "Analyzing your report...",
+      "description": "This usually takes around 15–30 seconds.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Upload Complete",
+          "description": "Your medical report has been received successfully.",
+          "status": "complete"
+        },
+        {
+          "id": 2,
+          "title": "Extracting Report",
+          "description": "Reading text and identifying medical terminology.",
+          "status": "active"
+        },
+        {
+          "id": 3,
+          "title": "AI Analysis",
+          "description": "Interpreting biomarkers and comparing them with reference ranges.",
+          "status": "pending"
+        },
+        {
+          "id": 4,
+          "title": "Preparing Explanation",
+          "description": "Generating easy-to-understand insights and recommendations.",
+          "status": "pending"
+        }
+      ]
+    },
+    "reportHeader": {
+      "label": "Analysis Result",
+      "title": "Sample Report: CBC & Vitamin Profile",
+      "uploadedAt": "Oct 24, 2024",
+      "overviewTitle": "AI Overview",
+      "overview": "Your report shows signs of mild anemia and Vitamin D deficiency. Other parameters like blood sugar (HbA1c) are near normal ranges, but warrant a lifestyle check."
+  },
   "results": {
     "sectionTitle": "Insight Summary",
     "statusBadge": "Consult soon",
@@ -94,14 +131,23 @@
       "description": "Securely store your previous reports to track health trends over time with full privacy control."
     }
   ],
-  "footer": {
-    "brand": "ReportSaathi",
-    "disclaimer": "© 2024 ReportSaathi. For informational purposes only. AI can make mistakes. Always confirm with a qualified healthcare provider. Medical information is sensitive; we do not sell your data.",
-    "links": [
-      { "label": "Privacy Policy", "url": "#" },
-      { "label": "Terms of Service", "url": "#" },
-      { "label": "Medical Disclaimer", "url": "#" },
-      { "label": "Contact Support", "url": "#" }
-    ]
+    "footer": {
+      "brand": "ReportSaathi",
+      "copyright": "© 2024 ReportSaathi. All rights reserved.",
+      "disclaimer": "Medical Disclaimer: This AI tool is for educational purposes only and not a substitute for professional medical advice.",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "url": "#"
+        },
+        {
+          "label": "Terms of Service",
+          "url": "#"
+        },
+        {
+          "label": "Medical Disclaimer",
+          "url": "#"
+        }
+      ]
+    }
   }
-}

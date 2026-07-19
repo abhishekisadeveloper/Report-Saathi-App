@@ -135,3 +135,26 @@ body {
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 10px; }
 ::-webkit-scrollbar-thumb:hover { background: #353534; }
+
+/* Skeletone animation */
+@keyframes ds-shimmer {
+  0% {
+    background-position: -600px 0;
+  }
+
+  100% {
+    background-position: 600px 0;
+  }
+}
+
+.ds-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--ds-color-surface-container-low) 25%,
+    var(--ds-color-surface-container-high) 50%,
+    var(--ds-color-surface-container-low) 75%
+  );
+
+  background-size: 1000px 100%;
+  animation: ds-shimmer 1.6s linear infinite;
+}

@@ -9,50 +9,63 @@ import { InsightCard } from "@/app/ui/InsightCard";
 import { QuestionItem } from "@/app/ui/QuestionItem";
 import { TrustCard } from "@/app/ui/TrustCard";
 import homeData from "@/data/home.json";
-import { Typography } from "./ui/Typography";
+import { Typography } from "@/app/ui/Typography";
+import { Footer } from "@/app/ui/Footer";
 
 // react icons.
 import { IoWarningOutline } from "react-icons/io5";
 import { LuNewspaper } from "react-icons/lu";
 import { TbReportAnalytics } from "react-icons/tb";
-
-
+import { ReportHeader } from "@/app/ui/ReportHeader";
+import { AnalysisProgress } from "@/app/ui/loading/AnalysisProgress";
 
 export default function Home() {
   const [language, setLanguage] = useState("en");
+  const [status, setStatus] = useState("idle");
 
   const handleUpload = () => {
-    alert("Analysis starting... (Simulation)");
+    setStatus("loading");
+
+    setTimeout(() => {
+      setStatus("success");
+    }, 2000);
   };
 
   const handleQuestionClick = (questionText) => {
     alert(`Preparing detailed explanation for: "${questionText}"`);
   };
 
-  const { nav, hero, uploadCard, results, questions, trust, footer } = homeData;
+  const { nav, hero, uploadCard, results, questions, trust, footer, analysisProgress } = homeData;
 
   return (
     <div className="antialiased bg-surface overflow-x-hidden">
-      
       {/* TopNavBar */}
-      <NavBar 
-        brand={nav.brand} 
-        links={nav.links} 
-        signInLabel={nav.signInLabel} 
+      <NavBar
+        brand={nav.brand}
+        links={nav.links}
+        signInLabel={nav.signInLabel}
       />
 
       {/* Main Column */}
-      <main className="pt-xxl pb-xxl px-gutter max-w-[800px] mx-auto">
-        
+      <main className="pt-xxl pb-xl px-gutter max-w-[800px] mx-auto">
         {/* Hero Section */}
         <section className="mt-xxl mb-xl text-center flex flex-col gap-md items-center">
-          <Typography variant="display-lg" className="text-primary tracking-tight mx-auto">
+          <Typography
+            variant="display-lg"
+            className="text-primary tracking-tight mx-auto"
+          >
             {hero.title}
           </Typography>
-          <Typography variant="body-lg" className="font-body-lg text-body-lg text-on-surface-variant max-w-[500px]">
+          <Typography
+            variant="body-lg"
+            className="font-body-lg text-body-lg text-on-surface-variant max-w-[500px]"
+          >
             {hero.description}
           </Typography>
-          <Typography variant="label-sm" className="font-label-sm text-label-sm text-outline px-md py-xs bg-surface-container-low rounded-full border border-outline-variant uppercase tracking-widest">
+          <Typography
+            variant="label-sm"
+            className="font-label-sm text-label-sm text-outline px-md py-xs bg-surface-container-low rounded-full border border-outline-variant uppercase tracking-widest"
+          >
             {hero.disclaimer}
           </Typography>
         </section>
@@ -66,38 +79,43 @@ export default function Home() {
                   {/* {uploadCard.title}*/}
                   <LuNewspaper size={22} />
                 </span>
-                <Typography variant="body-lg" className="material-symbols-outlined text-primary">Upload Report</Typography>
+                <Typography
+                  variant="body-lg"
+                  className="material-symbols-outlined text-primary"
+                >
+                  Upload Report
+                </Typography>
               </div>
-              
+
               {/* Language Toggle */}
-              <LanguageToggle 
-                value={language} 
-                onChange={setLanguage} 
+              <LanguageToggle
+                value={language}
+                onChange={setLanguage}
                 options={uploadCard.languages}
               />
             </div>
 
             {/* Drag & Drop Area */}
-            <UploadZone 
-              dropText={uploadCard.dropText} 
-              dropSubtext={uploadCard.dropSubtext} 
-              onUpload={handleUpload} 
+            <UploadZone
+              dropText={uploadCard.dropText}
+              dropSubtext={uploadCard.dropSubtext}
+              onUpload={handleUpload}
             />
 
             {/* Actions */}
             <div className="flex flex-col sm:flex-row gap-md">
-              <Button 
-                variant="primary" 
-                size="lg" 
+              <Button
+                variant="primary"
+                size="lg"
                 icon={<TbReportAnalytics size={24} />}
                 onClick={handleUpload}
                 className="flex-grow py-md"
               >
                 {uploadCard.primaryAction}
               </Button>
-              <Button 
-                variant="secondary" 
-                size="lg" 
+              <Button
+                variant="secondary"
+                size="lg"
                 onClick={handleUpload}
                 className="flex-grow py-md"
               >
@@ -107,90 +125,83 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Result Preview Section (Demo State) */}
-        <section className="border-t border-outline-variant pt-xxl">
-          <div className="flex items-center justify-between mb-lg">
-            <Typography variant="headline-md" className="font-headline-md text-headline-md text-primary">
-              {results.sectionTitle}
-            </Typography>
-            <div className="flex items-center gap-xs text-amber-400 bg-amber-400/10 px-md py-1 rounded-full border border-amber-400/20">
-              <span className="font-label-sm text-label-sm uppercase tracking-wider font-bold">
-                {/* {results.statusBadge}*/}
-                <IoWarningOutline size={22} />
-              </span>
-              <Typography variant="body-sm" className="material-symbols-outlined uppercase">Consult soon</Typography>
-            </div>
-          </div>
+        {status === "loading" && <AnalysisProgress {...analysisProgress} />}
 
-          {/* Insights List */}
-          <div className="flex flex-col gap-md">
-            {results.items.map((item) => (
-              <InsightCard 
-                key={item.id} 
-                name={item.name} 
-                value={item.value} 
-                unit={item.unit} 
-                status={item.status}
-              >
-                {item.descriptions[language]}
-              </InsightCard>
-            ))}
-          </div>
+        {status === "success" && (
+          <>
+            {/* Result Preview Section (Demo State) */}
+            <section className="border-t border-outline-variant pt-xxl">
+              <ReportHeader {...homeData.reportHeader} />
+              <div className="flex items-center justify-between mb-lg">
+                <Typography
+                  variant="headline-md"
+                  className="font-headline-md text-headline-md text-primary"
+                >
+                  {results.sectionTitle}
+                </Typography>
+                <div className="flex items-center gap-xs text-amber-400 bg-amber-400/10 px-md py-1 rounded-full border border-amber-400/20">
+                  <span className="font-label-sm text-label-sm uppercase tracking-wider font-bold">
+                    {/* {results.statusBadge}*/}
+                    <IoWarningOutline size={22} />
+                  </span>
+                  <Typography
+                    variant="body-sm"
+                    className="material-symbols-outlined uppercase"
+                  >
+                    Consult soon
+                  </Typography>
+                </div>
+              </div>
 
-          {/* Questions Module */}
-          <div className="mt-xl">
-            <Typography className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-md">
-              {questions.title}
-            </Typography>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-sm">
-              {questions.items.map((q) => (
-                <QuestionItem 
-                  key={q.id} 
-                  question={q.text} 
-                  onClick={() => handleQuestionClick(q.text)}
+              {/* Insights List */}
+              <div className="flex flex-col gap-md">
+                {results.items.map((item) => (
+                  <InsightCard
+                    key={item.id}
+                    name={item.name}
+                    value={item.value}
+                    unit={item.unit}
+                    status={item.status}
+                  >
+                    {item.descriptions[language]}
+                  </InsightCard>
+                ))}
+              </div>
+
+              {/* Questions Module */}
+              <div className="mt-xl">
+                <Typography className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-md">
+                  {questions.title}
+                </Typography>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-sm">
+                  {questions.items.map((q) => (
+                    <QuestionItem
+                      key={q.id}
+                      question={q.text}
+                      onClick={() => handleQuestionClick(q.text)}
+                    />
+                  ))}
+                </div>
+              </div>
+            </section>
+
+          </>
+        )}
+            {/* Trust Points Bento */}
+            <section className="mt-xxl grid grid-cols-1 md:grid-cols-3 gap-md">
+              {trust.map((item) => (
+                <TrustCard
+                  key={item.title}
+                  icon={item.icon}
+                  title={item.title}
+                  description={item.description}
                 />
               ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Trust Points Bento */}
-        <section className="mt-xxl grid grid-cols-1 md:grid-cols-3 gap-md">
-          {trust.map((item) => (
-            <TrustCard 
-              key={item.title} 
-              icon={item.icon} 
-              title={item.title} 
-              description={item.description} 
-            />  
-          ))}
-        </section>
-
+            </section>
       </main>
 
       {/* Footer */}
-      <footer className="mt-xxl border-t border-outline-variant bg-surface-container-lowest py-xxl">
-        <div className="max-w-[800px] mx-auto px-gutter flex flex-col gap-md text-center">
-          <div className="font-headline-sm text-headline-sm font-bold text-on-surface">
-            {footer.brand}
-          </div>
-          <p className="font-label-sm text-label-sm text-on-surface-variant max-w-[600px] mx-auto leading-relaxed">
-            {footer.disclaimer}
-          </p>
-          <div className="flex flex-wrap justify-center gap-md mt-md">
-            {footer.links.map((link) => (
-              <a 
-                key={link.label} 
-                className="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" 
-                href={link.url}
-              >
-                {link.label}
-              </a>
-            ))}
-          </div>
-        </div>
-      </footer>
-
+      <Footer {...homeData.footer} />
     </div>
   );
 }
