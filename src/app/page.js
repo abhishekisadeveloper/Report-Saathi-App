@@ -14,7 +14,8 @@ import { Typography } from "./ui/Typography";
 // react icons.
 import { IoWarningOutline } from "react-icons/io5";
 import { LuNewspaper } from "react-icons/lu";
-import { CiChat1 } from "react-icons/ci";
+import { TbReportAnalytics } from "react-icons/tb";
+
 
 
 export default function Home() {
@@ -63,7 +64,7 @@ export default function Home() {
               <div className="flex items-center gap-sm">
                 <span className="font-label-md text-label-md text-on-surface">
                   {/* {uploadCard.title}*/}
-                  <LuNewspaper />
+                  <LuNewspaper size={22} />
                 </span>
                 <Typography variant="body-lg" className="material-symbols-outlined text-primary">Upload Report</Typography>
               </div>
@@ -88,7 +89,7 @@ export default function Home() {
               <Button 
                 variant="primary" 
                 size="lg" 
-                icon="analytics" 
+                icon={<TbReportAnalytics size={24} />}
                 onClick={handleUpload}
                 className="flex-grow py-md"
               >
@@ -117,7 +118,7 @@ export default function Home() {
                 {/* {results.statusBadge}*/}
                 <IoWarningOutline size={22} />
               </span>
-              <Typography variant="body-lg" className="material-symbols-outlined uppercase">warning</Typography>
+              <Typography variant="body-sm" className="material-symbols-outlined uppercase">Consult soon</Typography>
             </div>
           </div>
 

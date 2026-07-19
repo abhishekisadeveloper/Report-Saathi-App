@@ -48,3 +48,79 @@
   --fw-label-sm: 600;
   --tracking-label-sm: 0.03em;
 }
+
+/* ================================
+   Tablet (768px - 1023px)
+================================ */
+
+@media (max-width: 1023px) {
+  :root {
+    /* display-lg */
+    --fs-display-lg: 42px;
+    --lh-display-lg: 50px;
+    --tracking-display-lg: -0.02em;
+
+    /* headline-lg */
+    --fs-headline-lg: 30px;
+    --lh-headline-lg: 38px;
+    --tracking-headline-lg: -0.01em;
+
+    /* headline-md */
+    --fs-headline-md: 22px;
+    --lh-headline-md: 30px;
+
+    /* body-lg */
+    --fs-body-lg: 17px;
+    --lh-body-lg: 27px;
+
+    /* body-md */
+    --fs-body-md: 16px;
+    --lh-body-md: 24px;
+
+    /* label-md */
+    --fs-label-md: 14px;
+    --lh-label-md: 20px;
+
+    /* label-sm */
+    --fs-label-sm: 12px;
+    --lh-label-sm: 16px;
+  }
+}
+
+/* ================================
+   Mobile (<768px)
+================================ */
+
+@media (max-width: 767px) {
+  :root {
+    /* display-lg */
+    --fs-display-lg: 36px;
+    --lh-display-lg: 44px;
+    --tracking-display-lg: -0.02em;
+
+    /* headline-lg */
+    --fs-headline-lg: 28px;
+    --lh-headline-lg: 36px;
+    --tracking-headline-lg: -0.01em;
+
+    /* headline-md */
+    --fs-headline-md: 20px;
+    --lh-headline-md: 28px;
+
+    /* body-lg */
+    --fs-body-lg: 16px;
+    --lh-body-lg: 26px;
+
+    /* body-md */
+    --fs-body-md: 15px;
+    --lh-body-md: 24px;
+
+    /* label-md */
+    --fs-label-md: 13px;
+    --lh-label-md: 18px;
+
+    /* label-sm */
+    --fs-label-sm: 11px;
+    --lh-label-sm: 15px;
+  }
+}
