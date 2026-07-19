@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "brand": "ReportSaathi",
+    "links": [
+      { "label": "How it works", "url": "#" },
+      { "label": "History", "url": "#" },
+      { "label": "Safety", "url": "#" }
+    ],
+    "signInLabel": "Sign in"
+  },
+  "hero": {
+    "title": "Your medical report, explained in plain language",
+    "description": "Upload a PDF or photo. Get simple explanations, unusual values highlighted, and better questions to ask your doctor.",
+    "disclaimer": "NOT MEDICAL ADVICE. FOR UNDERSTANDING ONLY."
+  },
+  "uploadCard": {
+    "title": "Upload Report",
+    "dropText": "Click to upload or drag and drop",
+    "dropSubtext": "PDF, JPG, PNG up to 5MB",
+    "primaryAction": "Upload report",
+    "secondaryAction": "Try sample report",
+    "languages": [
+      { "id": "en", "label": "English" },
+      { "id": "hinglish", "label": "Hinglish" }
+    ]
+  },
+  "results": {
+    "sectionTitle": "Insight Summary",
+    "statusBadge": "Consult soon",
+    "disclaimerTitle": "MEDICAL DISCLAIMER",
+    "disclaimerText": "ReportSaathi is an AI summary tool for informational purposes only. It does not replace clinical consultation, prescription diagnosis, or official advice from healthcare professionals.",
+    "items": [
+      {
+        "id": "hb",
+        "name": "Hemoglobin",
+        "value": "11.2",
+        "unit": "g/dL",
+        "status": "attention",
+        "range": "12.0 - 16.0 g/dL",
+        "descriptions": {
+          "en": "Your levels are slightly below the normal range, which may indicate fatigue. Low hemoglobin often suggests that your blood isn't carrying enough oxygen to your tissues, possibly linked to iron deficiency.",
+          "hinglish": "Aapka hemoglobin level normal se thoda kam hai, jisse thakan (fatigue) ho sakti hai. Iska matlab hai ki body tissues tak oxygen le jaane wale cells kam hain. Doctor se iron foods ke baare mein baat karein."
+        }
+      },
+      {
+        "id": "vitd",
+        "name": "Vitamin D",
+        "value": "12.5",
+        "unit": "ng/mL",
+        "status": "critical",
+        "range": "30.0 - 100.0 ng/mL",
+        "descriptions": {
+          "en": "Significantly low levels; common but requires attention for bone health and immune function. You may feel body aches or lethargy. Supplementation is often recommended at this stage.",
+          "hinglish": "Aapka Vitamin D level kafi kam hai. Isse bones aur immunity par asar padta hai, aur body aches ya energy ki kami lag sakti hai. Dhoop mein baithein aur doctor se supplement guidance lein."
+        }
+      },
+      {
+        "id": "hba1c",
+        "name": "HbA1c",
+        "value": "5.8",
+        "unit": "%",
+        "status": "attention",
+        "range": "4.0 - 5.6 %",
+        "descriptions": {
+          "en": "Just above the optimal range; suggests monitoring blood sugar trends over the last 3 months. This is in the 'prediabetes' range, meaning lifestyle changes now can make a big difference.",
+          "hinglish": "Aapka sugar average level normal se thoda upar hai. Ye 'prediabetes' ki range hai, yaani thoda sa lifestyle aur diet change karne se sugar level normal ho sakta hai."
+        }
+      }
+    ]
+  },
+  "questions": {
+    "title": "Questions to ask your doctor",
+    "items": [
+      { "id": "q1", "text": "What does my Vitamin D level mean for my energy?" },
+      { "id": "q2", "text": "Are these HbA1c levels reversible with diet?" },
+      { "id": "q3", "text": "Is my hemoglobin low enough to need supplements?" },
+      { "id": "q4", "text": "Should I re-test these in 3 or 6 months?" }
+    ]
+  },
+  "trust": [
+    {
+      "icon": "CiChat1",
+      "title": "Plain Language",
+      "description": "Complex medical jargon translated into everyday words you actually understand."
+    },
+    {
+      "icon": "MdOutlineLanguage",
+      "title": "Hinglish Friendly",
+      "description": "Switch seamlessly to Hinglish for explanations that feel more conversational and natural."
+    },
+    {
+      "icon": "FaLock",
+      "title": "Private History",
+      "description": "Securely store your previous reports to track health trends over time with full privacy control."
+    }
+  ],
+  "footer": {
+    "brand": "ReportSaathi",
+    "disclaimer": "© 2024 ReportSaathi. For informational purposes only. AI can make mistakes. Always confirm with a qualified healthcare provider. Medical information is sensitive; we do not sell your data.",
+    "links": [
+      { "label": "Privacy Policy", "url": "#" },
+      { "label": "Terms of Service", "url": "#" },
+      { "label": "Medical Disclaimer", "url": "#" },
+      { "label": "Contact Support", "url": "#" }
+    ]
+  }
+}

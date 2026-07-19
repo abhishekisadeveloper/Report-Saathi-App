@@ -1,0 +1,137 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+@import "../styles/colors.css";
+@import "../styles/spacing.css";
+@import "../styles/typography.css";
+
+@theme inline {
+  /* COLORS */
+  --color-surface: var(--ds-color-surface);
+  --color-surface-dim: var(--ds-color-surface-dim);
+  --color-surface-bright: var(--ds-color-surface-bright);
+  --color-surface-container-lowest: var(--ds-color-surface-container-lowest);
+  --color-surface-container-low: var(--ds-color-surface-container-low);
+  --color-surface-container: var(--ds-color-surface-container);
+  --color-surface-container-high: var(--ds-color-surface-container-high);
+  --color-surface-container-highest: var(--ds-color-surface-container-highest);
+  --color-on-surface: var(--ds-color-on-surface);
+  --color-on-surface-variant: var(--ds-color-on-surface-variant);
+  --color-inverse-surface: var(--ds-color-inverse-surface);
+  --color-inverse-on-surface: var(--ds-color-inverse-on-surface);
+  --color-outline: var(--ds-color-outline);
+  --color-outline-variant: var(--ds-color-outline-variant);
+  --color-surface-tint: var(--ds-color-surface-tint);
+  
+  --color-primary: var(--ds-color-primary);
+  --color-on-primary: var(--ds-color-on-primary);
+  --color-primary-container: var(--ds-color-primary-container);
+  --color-on-primary-container: var(--ds-color-on-primary-container);
+  --color-inverse-primary: var(--ds-color-inverse-primary);
+  
+  --color-secondary: var(--ds-color-secondary);
+  --color-on-secondary: var(--ds-color-on-secondary);
+  --color-secondary-container: var(--ds-color-secondary-container);
+  --color-on-secondary-container: var(--ds-color-on-secondary-container);
+  
+  --color-tertiary: var(--ds-color-tertiary);
+  --color-on-tertiary: var(--ds-color-on-tertiary);
+  --color-tertiary-container: var(--ds-color-tertiary-container);
+  --color-on-tertiary-container: var(--ds-color-on-tertiary-container);
+  
+  --color-error: var(--ds-color-error);
+  --color-on-error: var(--ds-color-on-error);
+  --color-error-container: var(--ds-color-error-container);
+  --color-on-error-container: var(--ds-color-on-error-container);
+  
+  --color-canvas-base: var(--ds-color-canvas-base);
+  --color-canvas-card: var(--ds-color-canvas-card);
+  --color-canvas-overlay: var(--ds-color-canvas-overlay);
+  
+  --color-border-subtle: var(--ds-color-border-subtle);
+  --color-text-offwhite: var(--ds-color-text-offwhite);
+  --color-text-muted-gray: var(--ds-color-text-muted-gray);
+  
+  --color-status-success: var(--ds-color-status-success);
+  --color-status-warning: var(--ds-color-status-warning);
+  --color-status-critical: var(--ds-color-status-critical);
+
+  /* Fonts */
+  --font-inter: var(--font-family-inter);
+
+  /* Spacing */
+  --spacing-base: var(--ds-spacing-base);
+  --spacing-xs: var(--ds-spacing-xs);
+  --spacing-sm: var(--ds-spacing-sm);
+  --spacing-md: var(--ds-spacing-md);
+  --spacing-lg: var(--ds-spacing-lg);
+  --spacing-xl: var(--ds-spacing-xl);
+  --spacing-xxl: var(--ds-spacing-xxl);
+  --spacing-container-max: var(--ds-spacing-container-max);
+  --spacing-gutter: var(--ds-spacing-gutter);
+
+  /* Radius */
+  --radius-sm: var(--ds-radius-sm);
+  --radius-default: var(--ds-radius-default);
+  --radius-md: var(--ds-radius-md);
+  --radius-lg: var(--ds-radius-lg);
+  --radius-xl: var(--ds-radius-xl);
+  --radius-full: var(--ds-radius-full);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-inter), sans-serif;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+.hero-gradient-text .letter {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card {
+  opacity: 0;
+  transform: scale(.92);
+  will-change: transform, opacity;
+}
+
+.card:first-child {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.text-gradient-green {
+  display: inline-block;
+  background-image: var(--gradient-green);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-chrome {
+  background: var(--gradient-chrome);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.upload-dashed {
+  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='12' ry='12' stroke='%23444748FF' stroke-width='2' stroke-dasharray='8%2c 12' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+  border-radius: 12px;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #353534; }

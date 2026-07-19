@@ -1,0 +1,50 @@
+:root {
+  /* Fonts */
+  --font-family-inter: 'Inter', sans-serif;
+  --font-family-default: var(--font-family-inter);
+
+  /* display-lg */
+  --fs-display-lg: 48px;
+  --lh-display-lg: 56px;
+  --fw-display-lg: 600;
+  --tracking-display-lg: -0.02em;
+
+  /* headline-lg */
+  --fs-headline-lg: 32px;
+  --lh-headline-lg: 40px;
+  --fw-headline-lg: 600;
+  --tracking-headline-lg: -0.01em;
+
+  /* headline-lg-mobile */
+  --fs-headline-lg-mobile: 28px;
+  --lh-headline-lg-mobile: 36px;
+  --fw-headline-lg-mobile: 600;
+  --tracking-headline-lg-mobile: -0.01em;
+
+  /* headline-md */
+  --fs-headline-md: 24px;
+  --lh-headline-md: 32px;
+  --fw-headline-md: 500;
+
+  /* body-lg */
+  --fs-body-lg: 18px;
+  --lh-body-lg: 28px;
+  --fw-body-lg: 400;
+
+  /* body-md */
+  --fs-body-md: 16px;
+  --lh-body-md: 24px;
+  --fw-body-md: 400;
+
+  /* label-md */
+  --fs-label-md: 14px;
+  --lh-label-md: 20px;
+  --fw-label-md: 500;
+  --tracking-label-md: 0.01em;
+
+  /* label-sm */
+  --fs-label-sm: 12px;
+  --lh-label-sm: 16px;
+  --fw-label-sm: 600;
+  --tracking-label-sm: 0.03em;
+}

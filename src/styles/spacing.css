@@ -1,0 +1,20 @@
+:root {
+  /* Spacing */
+  --ds-spacing-base: 8px;
+  --ds-spacing-xs: 4px;
+  --ds-spacing-sm: 8px;
+  --ds-spacing-md: 16px;
+  --ds-spacing-lg: 24px;
+  --ds-spacing-xl: 32px;
+  --ds-spacing-xxl: 64px;
+  --ds-spacing-container-max: 800px;
+  --ds-spacing-gutter: 24px;
+
+  /* Rounded */
+  --ds-radius-sm: 0.25rem;       /* 4px */
+  --ds-radius-default: 0.5rem;   /* 8px */
+  --ds-radius-md: 0.75rem;       /* 12px */
+  --ds-radius-lg: 1rem;          /* 16px */
+  --ds-radius-xl: 1.5rem;        /* 24px */
+  --ds-radius-full: 9999px;
+}

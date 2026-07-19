@@ -1,0 +1,93 @@
+:root {
+  /* Material-like design system colors */
+  --ds-color-surface: #131313;
+  --ds-color-surface-dim: #131313;
+  --ds-color-surface-bright: #3a3939;
+  --ds-color-surface-container-lowest: #0e0e0e;
+  --ds-color-surface-container-low: #1c1b1b;
+  --ds-color-surface-container: #201f1f;
+  --ds-color-surface-container-high: #2a2a2a;
+  --ds-color-surface-container-highest: #353534;
+  --ds-color-on-surface: #e5e2e1;
+  --ds-color-on-surface-variant: #c4c7c8;
+  --ds-color-inverse-surface: #e5e2e1;
+  --ds-color-inverse-on-surface: #313030;
+  --ds-color-outline: #8e9192;
+  --ds-color-outline-variant: #444748;
+  --ds-color-surface-tint: #c6c6c7;
+  
+  --ds-color-primary: #ffffff;
+  --ds-color-on-primary: #2f3131;
+  --ds-color-primary-container: #e2e2e2;
+  --ds-color-on-primary-container: #636565;
+  --ds-color-inverse-primary: #5d5f5f;
+  
+  --ds-color-secondary: #c7c6c6;
+  --ds-color-on-secondary: #2f3131;
+  --ds-color-secondary-container: #484949;
+  --ds-color-on-secondary-container: #b8b8b8;
+  
+  --ds-color-tertiary: #ffffff;
+  --ds-color-on-tertiary: #003824;
+  --ds-color-tertiary-container: #6ffbbe;
+  --ds-color-on-tertiary-container: #00734e;
+  
+  --ds-color-error: #ffb4ab;
+  --ds-color-on-error: #690005;
+  --ds-color-error-container: #93000a;
+  --ds-color-on-error-container: #ffdad6;
+  
+  --ds-color-primary-fixed: #e2e2e2;
+  --ds-color-primary-fixed-dim: #c6c6c7;
+  --ds-color-on-primary-fixed: #1a1c1c;
+  --ds-color-on-primary-fixed-variant: #454747;
+  
+  --ds-color-secondary-fixed: #e3e2e2;
+  --ds-color-secondary-fixed-dim: #c7c6c6;
+  --ds-color-on-secondary-fixed: #1a1c1c;
+  --ds-color-on-secondary-fixed-variant: #464747;
+  
+  --ds-color-tertiary-fixed: #6ffbbe;
+  --ds-color-tertiary-fixed-dim: #4edea3;
+  --ds-color-on-tertiary-fixed: #002113;
+  --ds-color-on-tertiary-fixed-variant: #005236;
+  
+  --ds-color-background: #131313;
+  --ds-color-on-background: #e5e2e1;
+  --ds-color-surface-variant: #353534;
+
+  /* Brand and style specific variables */
+  --ds-color-canvas-base: #0A0A0A;
+  --ds-color-canvas-card: #1A1A1A;
+  --ds-color-canvas-overlay: #242424;
+  --ds-color-border-subtle: #2A2A2A;
+  --ds-color-text-offwhite: #EDEDED;
+  --ds-color-text-muted-gray: #A1A1A1;
+
+  --ds-color-status-success: #10B981;
+  --ds-color-status-warning: #F59E0B;
+  --ds-color-status-critical: #EF4444;
+
+  /* Legacy layout gradients */
+  --gradient-chrome: linear-gradient(
+    -5.86289deg,
+    #a8a8a6 79.949%,
+    #696969 1.0593%,
+    #f9f8f6 39.327%,
+    #d4d4d4 68.025%,
+    #7f7f7f 99.413%
+  );
+  --gradient-metallic: linear-gradient(
+    331.47deg,
+    #A8A8A6 -79.95%,
+    #696969 1.06%,
+    #F9F8F6 39.33%,
+    #D4D4D4 68.03%,
+    #7F7F7F 99.41%
+  );
+  --gradient-green: linear-gradient(
+    186.57deg,
+    #7ff708 19.2%,
+    #3f8000 94.05%
+  );
+}
